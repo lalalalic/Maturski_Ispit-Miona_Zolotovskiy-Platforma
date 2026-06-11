@@ -1,0 +1,177 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    background:#eef4ff;
+    color:#222;
+}
+
+main{
+    flex:1;
+}
+
+header{
+    background:#111827;
+    color:white;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:15px;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px 40px;
+}
+
+.hero h1{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.7;
+}
+
+.boxes{
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:20px;
+}
+
+.box,
+.info-box,
+.contact-box,
+form,
+.video-box{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.08);
+}
+
+.box h2,
+.info-box h2,
+.contact-box h2,
+.video-section h2{
+    margin-bottom:10px;
+}
+
+.box p,
+.info-box p,
+.contact-box p{
+    line-height:1.6;
+}
+
+.video-section{
+    max-width:800px;
+    margin:auto;
+    padding:20px;
+    text-align:center;
+}
+
+.video-box a{
+    text-decoration:none;
+    color:#111827;
+    font-weight:bold;
+}
+
+.info{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.contact{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input,
+textarea{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+textarea{
+    min-height:120px;
+    resize:vertical;
+}
+
+button{
+    padding:12px;
+    border:none;
+    background:#111827;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:18px;
+    margin-top:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    margin-top:20px;
+}
+
+th,
+td{
+    border:1px solid #ccc;
+    padding:12px;
+    text-align:left;
+}
+
+th{
+    background:#111827;
+    color:white;
+}
